@@ -9,4 +9,4 @@ else:
 if weight <= 50:
     print("The person is eligible to donate.")
 else:
-    print("The person is not eligible to donate.")
+    print("The  person is not eligible to donate.")
